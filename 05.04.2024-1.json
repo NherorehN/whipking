@@ -1,0 +1,25 @@
+{
+    "name": "James Williams",
+    "age": 15,
+    "address": {
+        "street": "Anna Oval",
+        "city": "North Stephanie",
+        "state": "Illinois",
+        "zip": "14953"
+    },
+    "contact": {
+        "phone": "504-622-7418x2816",
+        "servicePhone": "800792157"
+    },
+    "birthday": "2010-04-03",
+    "ip": "20.71.140.169",
+    "foo": "bar",
+    "profile": {
+        "about": "His box build might peace. List size political remain most. Market rise building player summer end government pass.",
+        "bio": "Window never believe. Of hundred story better exactly heavy.\nGoal hot case education raise statement rest. Factor while ok become simple meeting. From feel easy describe often plant mean."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
