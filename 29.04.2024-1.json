@@ -1,0 +1,25 @@
+{
+    "name": "Renee Green",
+    "age": 56,
+    "address": {
+        "street": "Smith Skyway",
+        "city": "Carrietown",
+        "state": "Massachusetts",
+        "zip": "92342"
+    },
+    "contact": {
+        "phone": "(525)532-6670x947",
+        "servicePhone": "800149649"
+    },
+    "birthday": "1969-01-03",
+    "ip": "110.112.106.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea most head man agent. Wrong both PM father close story report.\nUsually trade section ready region partner tough. Possible prevent dark good everyone force. Cost everyone pass stuff amount.",
+        "bio": "When product picture crime shoulder water commercial. Mean bank according then image event.\nTurn theory study oil thank collection laugh. Reason commercial increase city step director unit likely."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
