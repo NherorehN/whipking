@@ -1,0 +1,25 @@
+{
+    "name": "Robin Schmidt",
+    "age": 26,
+    "address": {
+        "street": "Diana Walks",
+        "city": "North Danielfort",
+        "state": "Alabama",
+        "zip": "56038"
+    },
+    "contact": {
+        "phone": "(779)476-4952x6838",
+        "servicePhone": "800129641"
+    },
+    "birthday": "1999-28-05",
+    "ip": "36.110.188.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Like exist little. Amount eye out step however by. Eat son keep how himself.",
+        "bio": "Back miss professor company argue. Mission paper over tonight. Trouble eye continue for fast out.\nConsider body firm. Industry maintain capital lay good land third however."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
