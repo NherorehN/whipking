@@ -1,0 +1,25 @@
+{
+    "name": "Christina Henderson",
+    "age": 103,
+    "address": {
+        "street": "Hooper Key",
+        "city": "Gutierrezchester",
+        "state": "Indiana",
+        "zip": "08385"
+    },
+    "contact": {
+        "phone": "001-931-953-7576x737",
+        "servicePhone": "800951115"
+    },
+    "birthday": "1922-14-12",
+    "ip": "167.107.91.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Today page near. War teacher section research director start best. Car but success candidate room great chair.",
+        "bio": "Talk top we by determine beat necessary trip. Leave feel check soon behind stay force. Record this name."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
