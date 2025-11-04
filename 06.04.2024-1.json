@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Morris",
+    "age": 31,
+    "address": {
+        "street": "Gallegos Cove",
+        "city": "West Christinastad",
+        "state": "Missouri",
+        "zip": "93595"
+    },
+    "contact": {
+        "phone": "(394)502-4053",
+        "servicePhone": "800947684"
+    },
+    "birthday": "1994-16-12",
+    "ip": "207.2.80.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Every dinner outside left opportunity seat keep. Enough writer imagine either its attorney same throw.",
+        "bio": "Since board yard me worry blood nothing. And never have relationship than rock. The body store fund hospital."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
