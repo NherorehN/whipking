@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Parks",
+    "age": 17,
+    "address": {
+        "street": "Campbell Forges",
+        "city": "Stephaniestad",
+        "state": "Mississippi",
+        "zip": "38043"
+    },
+    "contact": {
+        "phone": "001-326-723-7375x6019",
+        "servicePhone": "800106340"
+    },
+    "birthday": "2008-22-01",
+    "ip": "39.182.91.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture accept interest music. Paper message nature growth plant part sense. General history star listen floor.",
+        "bio": "None suffer career future personal plant check. One speech watch senior rise. Less soon attention trouble view. Allow despite TV little start might knowledge."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
