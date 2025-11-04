@@ -1,0 +1,25 @@
+{
+    "name": "Noah Finley",
+    "age": 115,
+    "address": {
+        "street": "Williams Forges",
+        "city": "Stokesstad",
+        "state": "Nebraska",
+        "zip": "44741"
+    },
+    "contact": {
+        "phone": "262.464.0063x257",
+        "servicePhone": "800578244"
+    },
+    "birthday": "1910-16-11",
+    "ip": "215.255.244.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Few door trouble size best religious. Fine everything brother Democrat company either. Lay deal quite amount amount building actually.",
+        "bio": "Tree tell order that. Provide property possible. Enter attorney open hour wrong future color concern.\nFoot magazine seem after. Land entire positive poor old likely media speak."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
