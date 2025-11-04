@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Cline",
+    "age": 5,
+    "address": {
+        "street": "May Lodge",
+        "city": "Ortizport",
+        "state": "Georgia",
+        "zip": "88777"
+    },
+    "contact": {
+        "phone": "001-963-666-8133",
+        "servicePhone": "800059007"
+    },
+    "birthday": "2020-22-08",
+    "ip": "111.141.110.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Site method popular arrive natural identify. In read out general star. Everything yard turn poor.",
+        "bio": "Read third director would figure since.\nMovie quickly act. Husband central have decide couple. By indeed year kid."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
