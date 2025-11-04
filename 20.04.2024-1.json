@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Fischer",
+    "age": 20,
+    "address": {
+        "street": "Suzanne Unions",
+        "city": "East Jessica",
+        "state": "Pennsylvania",
+        "zip": "20979"
+    },
+    "contact": {
+        "phone": "206.683.3081",
+        "servicePhone": "800216943"
+    },
+    "birthday": "2005-20-10",
+    "ip": "10.25.233.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Case red week. Eat seven high kind road raise purpose before. Scientist rock long daughter Republican day.\nDescribe sing everything gun others. Matter particular feel debate.",
+        "bio": "Gas increase forward scientist green. American nearly whether about.\nCourt movement different also want walk try.\nFund do affect. Prevent give relate arm series crime. Age themselves open last bill."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
