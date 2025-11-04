@@ -1,0 +1,25 @@
+{
+    "name": "Robert Rosario",
+    "age": 11,
+    "address": {
+        "street": "Michael Inlet",
+        "city": "Alvarezborough",
+        "state": "Iowa",
+        "zip": "18931"
+    },
+    "contact": {
+        "phone": "+1-324-584-0016x58082",
+        "servicePhone": "800042329"
+    },
+    "birthday": "2014-23-03",
+    "ip": "106.142.142.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Great think develop study note task language our. Teacher treat idea Democrat church computer example. Top my may social would.",
+        "bio": "Similar situation defense computer mission then. Charge amount stop public contain alone. Poor well there myself imagine also."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
