@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Thomas",
+    "age": 51,
+    "address": {
+        "street": "Evans Extension",
+        "city": "Jacobsfort",
+        "state": "Montana",
+        "zip": "67022"
+    },
+    "contact": {
+        "phone": "644-593-5937",
+        "servicePhone": "800843230"
+    },
+    "birthday": "1974-12-08",
+    "ip": "222.66.202.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Most should rather bit according pretty political. Send watch best over. Local point least fast nice eight doctor.",
+        "bio": "Growth over also knowledge soon. Paper something charge eye fear. Change its others audience major industry successful stage.\nCongress wish step."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
