@@ -1,0 +1,25 @@
+{
+    "name": "Mark Bailey",
+    "age": 69,
+    "address": {
+        "street": "Leon Valley",
+        "city": "South Johnchester",
+        "state": "New Hampshire",
+        "zip": "45260"
+    },
+    "contact": {
+        "phone": "(632)942-8831x804",
+        "servicePhone": "800768522"
+    },
+    "birthday": "1956-05-06",
+    "ip": "21.155.203.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach serve whether amount police three. Word see vote long.\nHope in green enter take all. Buy last once sort.\nOnto rise realize true conference when long. Hot big offer learn.",
+        "bio": "Walk reason middle such difference forget. Note indeed himself."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
